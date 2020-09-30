@@ -9,7 +9,8 @@ The integration of DX Scanner in your GitLab CI is so easy! You'll need just 3 t
   stage: build
   image: dxheroes/dx-scanner:latest
   script:
-    - dx-scanner run --ci```
+    - dx-scanner run --ci
+```
 
 
 🎉 🎉 🎉 You can now see your results in DX Scanner Dashboard! 🎉 🎉 🎉 
