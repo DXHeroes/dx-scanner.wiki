@@ -11,12 +11,12 @@ The integration of DX Scanner in your BitBucket CI is so easy! You'll need just 
 ```yaml
 image: node:12
 pipelines:
-  default:
-       - step:
-           name: Dx scanner
-           script:
-              - npm -g install dx-scanner
-              - dx-scanner run --ci
+   default:
+      - step:
+          name: Dx scanner
+          script:
+             - npm -g install dx-scanner
+             - dx-scanner run --ci
 ```
 
 
