@@ -3,7 +3,7 @@ The integration of DX Scanner in your BitBucket CI is so easy! You'll need just 
 1) Register on [DX Scanner web](https://dxscanner.io/).
 
 2) Add your personal access token in ENV variables. You'll find it in your DX Scanner profile after login.
-```
+```yaml
   DXSCANNER_API_TOKEN=${DXSCANNER_API_TOKEN}
 ```
 
