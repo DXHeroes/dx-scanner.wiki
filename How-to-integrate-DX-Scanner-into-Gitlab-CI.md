@@ -3,17 +3,17 @@ The integration of DX Scanner in your GitLab CI is so easy! You'll need just 3 t
 1) Register on [DX Scanner web](https://dxscanner.io/).
 
 2) Add your personal access token in ENV variables. You'll find it in your DX Scanner profile after login.
-```
+```yaml
   DXSCANNER_API_TOKEN=${DXSCANNER_API_TOKEN}
 ```
 
 3) Copy this code snippet in your **.gitlab-ci.yml**
 ```yaml
   dx-scan:
-  stage: build
-  image: dxheroes/dx-scanner:latest
-  script:
-    - dx-scanner run --ci
+    stage: build
+    image: dxheroes/dx-scanner:latest
+    script:
+      - dx-scanner run --ci
 ```
 
 
