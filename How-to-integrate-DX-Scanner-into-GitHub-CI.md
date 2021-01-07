@@ -1,8 +1,8 @@
-The integration of DX Scanner in your GitHub CI is so easy! You'll need just 3 things:
+The integration of DX Scanner in your GitHub CI is so easy! 
 
-1) Register on [DX Scanner web](https://dxscanner.io/).
+Given you have successfully created your team's workspace, there are only two more steps to do:
 
-2) Next go into the repository settings and head to Secrets tab.
+1) Next go into the repository settings and head to Secrets tab.
 Here you shall add your personal access token into ENV variables. You'll find it in your DX Scanner profile after login or on your workspace management page.
 ```yaml
   DXSCANNER_API_TOKEN=${DXSCANNER_API_TOKEN}
@@ -20,7 +20,7 @@ Your Github access token should have following rights:
 * repo:invite Access repository invitations
 * security_events
 
-3) Copy this code snippet in your **.github/workflows/main.yml**
+2) Copy this code snippet in your **.github/workflows/main.yml**
 ```yaml
 name: DX Scanner
 on: push
