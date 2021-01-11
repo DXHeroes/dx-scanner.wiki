@@ -18,7 +18,7 @@ pipeline {
         stage('DsScanner') {
             steps {
                 checkout scm
-                withCredentials([string(credentialsId: 'dxscanner_api_token_secret_name', variable: 'DXSCANNER_API_TOKEN'), string(credentialsId: 'git_hub_token_secret_name', variable: 'GH_TOKEN')]) {
+                withCredentials([string(credentialsId: 'dxscanner_api_token_secret', variable: 'DXSCANNER_API_TOKEN'), string(credentialsId: 'github_token_secret', variable: 'GH_TOKEN')]) {
                   sh 'dx-scanner run --ci -a $GH_TOKEN -t $DXSCANNER_API_TOKEN'
                 }
             }
