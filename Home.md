@@ -19,6 +19,8 @@ Later on, depending on CI you use, navigate to the respective one bellow and fol
 
 [How to integrate DX Scanner into BitBucket CI](https://github.com/DXHeroes/dx-scanner/wiki/How-to-integrate-DX-Scanner-into-BitBucket-CI)
 
+[How to integrate DX Scanner into Jenkins CI](https://github.com/DXHeroes/dx-scanner/wiki/How-to-integrate-DX-Scanner-into-Jenkins-CI)
+
 Now you should be all set to increase your team's DX!
 
 In case you have encountered a problem, please let us know at [support@dxscanner.io](mailto:support@dxscanner.io)
