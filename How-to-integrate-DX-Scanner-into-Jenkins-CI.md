@@ -15,7 +15,7 @@ pipeline {
         docker { image 'dxheroes/dx-scanner:latest' }
     }
     stages {
-        stage('DsScanner') {
+        stage('DxScanner') {
             steps {
                 checkout scm
                 withCredentials([string(credentialsId: 'dxscanner_api_token_secret', variable: 'DXSCANNER_API_TOKEN'), string(credentialsId: 'github_token_secret', variable: 'GH_TOKEN')]) {
