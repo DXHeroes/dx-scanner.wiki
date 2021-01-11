@@ -10,10 +10,10 @@
 3) Copy this code snippet in your **.gitlab-ci.yml**
 ```yaml
   dx-scan:
-  stage: build
-  image: dxheroes/dx-scanner:latest
-  script:
-    - dx-scanner run --ci
+    stage: build
+    image: dxheroes/dx-scanner:latest
+    script:
+      - dx-scanner run --ci
 ```
 
 
